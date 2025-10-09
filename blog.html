@@ -3,247 +3,162 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+    <title>Learn N Code Learning Library</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="icon" type="image/png" href="favicon.png">
   </head>
   <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-          <a class="navbar-brand" href="#">Navbar</a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#">Link</a>
-              </li>
-              <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                  Dropdown
-                </a>
-                <ul class="dropdown-menu">
-                  <li><a class="dropdown-item" href="#">Action</a></li>
-                  <li><a class="dropdown-item" href="#">Another action</a></li>
-                  <li><hr class="dropdown-divider"></li>
-                  <li><a class="dropdown-item" href="#">Something else here</a></li>
-                </ul>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-              </li>
-            </ul>
-            <form class="d-flex" role="search">
-              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
-              <button class="btn btn-outline-success" type="submit">Search</button>
-            </form>
+    <header>
+      <div class="container navbar">
+        <a class="brand" href="index.html">
+          <img src="logo.png" alt="Learn N Code" width="56" height="56">
+          <span>Learn N Code</span>
+        </a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="blog.html">Learning Library</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="https://github.com/LearnNCode-org" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn-secondary btn" href="mailto:contact@learnncode.org">
+            <i class="bi bi-envelope"></i>
+            Contact
+          </a>
+          <a class="btn" href="#featured">
+            <i class="bi bi-lightning"></i>
+            Featured guides
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1>Dive into the Learning Library</h1>
+          <p>Discover beginner-friendly tutorials, challenge prompts, unplugged activities, and AI-powered project blueprints curated for curious minds.</p>
+        </div>
+      </section>
+
+      <section class="section" id="featured">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Featured playlists</h2>
+            <p class="section-subtitle">Jumpstart your learning with curated collections designed by our mentors.</p>
+          </div>
+          <div class="card-grid">
+            <article class="blog-card">
+              <span class="tag">Beginner</span>
+              <h3>Start with storytelling & Scratch</h3>
+              <p>Five playful mini-projects that introduce loops, conditionals, and creative storytelling.</p>
+              <div class="blog-meta">
+                <span><i class="bi bi-clock"></i> 3 hours</span>
+                <span><i class="bi bi-people"></i> Ages 7–10</span>
+              </div>
+              <a class="btn btn-secondary" href="#library">View playlist</a>
+            </article>
+            <article class="blog-card">
+              <span class="tag">Intermediate</span>
+              <h3>Creative web makers</h3>
+              <p>HTML, CSS, and JavaScript projects culminating in a personal showcase website.</p>
+              <div class="blog-meta">
+                <span><i class="bi bi-clock"></i> 5 hours</span>
+                <span><i class="bi bi-people"></i> Ages 11–14</span>
+              </div>
+              <a class="btn btn-secondary" href="#library">View playlist</a>
+            </article>
+            <article class="blog-card">
+              <span class="tag">Advanced</span>
+              <h3>AI & data detectives</h3>
+              <p>Learn Python basics, explore datasets, and build responsible AI prototypes.</p>
+              <div class="blog-meta">
+                <span><i class="bi bi-clock"></i> 6 hours</span>
+                <span><i class="bi bi-people"></i> Ages 13–17</span>
+              </div>
+              <a class="btn btn-secondary" href="#library">View playlist</a>
+            </article>
           </div>
         </div>
-      </nav>
+      </section>
 
-      <h1 style="text-align: center;"> Blog Entries </h1>
+      <section class="section" id="library">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Browse all guides & stories</h2>
+            <p class="section-subtitle">Use filters to find a lesson that matches your interests or experience level.</p>
+          </div>
+          <div class="blog-filters">
+            <button class="filter-button active" data-filter="all">All</button>
+            <button class="filter-button" data-filter="beginner">Beginner</button>
+            <button class="filter-button" data-filter="intermediate">Intermediate</button>
+            <button class="filter-button" data-filter="advanced">Advanced</button>
+            <button class="filter-button" data-filter="ai">AI & Ethics</button>
+            <button class="filter-button" data-filter="unplugged">Unplugged</button>
+          </div>
+          <div class="blog-grid" id="blog-grid" role="list"></div>
+          <div class="empty-state" id="empty-state" hidden>
+            <i class="bi bi-search" style="font-size: 2rem; color: var(--brand-primary);"></i>
+            <h3>No posts match this filter… yet!</h3>
+            <p>We release new guides weekly. Try another filter or request a topic at <a href="mailto:contact@learnncode.org">contact@learnncode.org</a>.</p>
+          </div>
+        </div>
+      </section>
+    </main>
 
-      <h6>
-        We make various blogs on different subjects of computer science. This list is ordered by the more recent blogs being at the top. 
-      </h6>
-
+    <footer>
       <div class="container">
-        <div class="row justify-content-center">  
-
-            <div class="col-auto col-md">
-              <div class="dropdown">
-                <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
-                  Category
-                </button>
-                <ul class="dropdown-menu">
-                  <li>
-                    <div class="checkbox">
-                        <label>
-                            <input type="checkbox">Two
-                        </label>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="checkbox">
-                        <label>
-                            <input type="checkbox">Two
-                        </label>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="checkbox">
-                        <label>
-                            <input type="checkbox">Two
-                        </label>
-                    </div>
-                  </li>
-                </ul>
-              </div>
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">
+              <img src="logo.png" alt="Learn N Code logo" width="48" height="48">
+              <span>Learn N Code</span>
             </div>
-
-
-            <div class="col-auto col-md">
-              <div class="dropdown">
-                <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
-                  Author
-                </button>
-                <ul class="dropdown-menu">
-                  <li>
-                    <div class="checkbox">
-                        <label>
-                            <input type="checkbox">Two
-                        </label>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="checkbox">
-                        <label>
-                            <input type="checkbox">Two
-                        </label>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="checkbox">
-                        <label>
-                            <input type="checkbox">Two
-                        </label>
-                    </div>
-                  </li>
-                </ul>
-              </div>
+            <p style="margin-top: 1rem;">Curated resources to help kids explore coding, AI, and creative technology.</p>
+          </div>
+          <div>
+            <h4>Explore more</h4>
+            <div class="footer-links">
+              <a href="index.html#learning-paths">Learning Paths</a>
+              <a href="about.html#mentorship">Mentorship</a>
+              <a href="about.html#team">Our Collective</a>
             </div>
-
-            <div class="col-auto col-md">
-              <div class="dropdown">
-                <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
-                  Dropdown button
-                </button>
-                <ul class="dropdown-menu">
-                  <li>
-                    <div class="checkbox">
-                        <label>
-                            <input type="checkbox">Two
-                        </label>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="checkbox">
-                        <label>
-                            <input type="checkbox">Two
-                        </label>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="checkbox">
-                        <label>
-                            <input type="checkbox">Two
-                        </label>
-                    </div>
-                  </li>
-                </ul>
-              </div>
+          </div>
+          <div>
+            <h4>Get involved</h4>
+            <div class="footer-links">
+              <a href="mailto:contact@learnncode.org">Suggest a topic</a>
+              <a href="mailto:volunteer@learnncode.org">Become a mentor</a>
             </div>
-
-            <div class="col-auto col-md">
-              <div class="dropdown">
-                <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
-                  Dropdown button
-                </button>
-                <ul class="dropdown-menu">
-                  <li>
-                    <div class="checkbox">
-                        <label>
-                            <input type="checkbox">Two
-                        </label>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="checkbox">
-                        <label>
-                            <input type="checkbox">Two
-                        </label>
-                    </div>
-                  </li>
-                  <li>
-                    <div class="checkbox">
-                        <label>
-                            <input type="checkbox">Two
-                        </label>
-                    </div>
-                  </li>
-                </ul>
-              </div>
+            <div class="social-links">
+              <a href="https://github.com/LearnNCode-org" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+              <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
             </div>
-        
+          </div>
+          <div>
+            <h4>Stay curious</h4>
+            <p>Sign up for new lesson drops and seasonal workshops.</p>
+            <div class="input-group">
+              <input type="email" placeholder="you@example.com" aria-label="Email">
+              <button class="btn" type="button">Subscribe</button>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <small>© <span id="year"></span> Learn N Code. Learn boldly, code kindly.</small>
         </div>
       </div>
+    </footer>
 
-      <br><br><hr><br><br>
-
-      <div class="container">
-        <div class="row justify-content-center">
-
-            <a href="index.html" class="flex flex-col group w-full" style="color: black; text-decoration: none;">
-                <div class="col-auto col-md" style="text-align: center;">
-                    <div class="card" style="width: 18rem;">
-                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-info">New!</span>
-                        <div class="card-body">
-                        <img src="pc-icon-25.png" class="img-thumbnail" width="50%">
-                        <h5 class="card-title">Intro to HTML</h5>
-                        <h6 class="card-subtitle mb-2 text-body-secondary">Author: Author</h6>
-                        <h6 class="card-subtitle mb-2 text-body-secondary-text">Date: 9-13-2023</h6>
-                        <a href="html.html" class="card-link" style="color: black; text-decoration: none;">Category: HTML/CS/JS</a>
-                        <a href="#" class="card-link"></a>
-                        </div>
-                    </div>
-                </div>
-            </a>    
-
-
-            <div class="col-auto col-md">
-                <div class="card" style="width: 18rem;">
-                    <div class="card-body">
-                    <h5 class="card-title">Card title</h5>
-                    <h6 class="card-subtitle mb-2 text-body-secondary">Card subtitle</h6>
-                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                    <a href="#" class="card-link">Card link</a>
-                    <a href="#" class="card-link">Another link</a>
-                    </div>
-                </div>
-            </div>
-
-
-            <div class="col-auto col-md">
-                <div class="card" style="width: 18rem;">
-                    <div class="card-body">
-                    <h5 class="card-title">Card title</h5>
-                    <h6 class="card-subtitle mb-2 text-body-secondary">Card subtitle</h6>
-                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                    <a href="#" class="card-link">Card link</a>
-                    <a href="#" class="card-link">Another link</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-auto col-md">
-                <div class="card" style="width: 18rem;">
-                    <div class="card-body">
-                    <h5 class="card-title">Card title</h5>
-                    <h6 class="card-subtitle mb-2 text-body-secondary">Card subtitle</h6>
-                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                    <a href="#" class="card-link">Card link</a>
-                    <a href="#" class="card-link">Another link</a>
-                    </div>
-                </div>
-            </div>
-        
-        </div>
-      </div>
-      
-    
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>
+    <script src="assets/js/blogs.js" type="module"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
   </body>
 </html>

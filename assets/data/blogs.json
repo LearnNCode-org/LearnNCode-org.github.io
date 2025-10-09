@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Code a kindness tracker dashboard",
+    "summary": "Collect daily acts of kindness, explore data with Python, and visualize gratitude using Plotly charts.",
+    "author": "Coach Leo",
+    "date": "September 18, 2023",
+    "level": "intermediate",
+    "topics": ["python", "data", "ai"],
+    "readTime": "12 min read",
+    "url": "blogs/blog1.html"
+  },
+  {
+    "title": "Remix fairy tales in Scratch",
+    "summary": "Use loops, custom sprites, and sound design to turn a classic story into an interactive adventure.",
+    "author": "Maya (Age 11)",
+    "date": "October 2, 2023",
+    "level": "beginner",
+    "topics": ["scratch", "storytelling"],
+    "readTime": "10 min read",
+    "url": "#"
+  },
+  {
+    "title": "Design an inclusive chatbot persona",
+    "summary": "Explore responsible AI by creating a chatbot with empathy, fairness, and accessibility in mind.",
+    "author": "Innovation Studio",
+    "date": "November 5, 2023",
+    "level": "advanced",
+    "topics": ["ai", "ethics"],
+    "readTime": "14 min read",
+    "url": "#"
+  },
+  {
+    "title": "Unplugged: Algorithm treasure hunt",
+    "summary": "Guide friends through a paper maze using clear instructions and debugging check-ins—no screens required!",
+    "author": "Mentor Guild",
+    "date": "January 8, 2024",
+    "level": "beginner",
+    "topics": ["unplugged", "logic"],
+    "readTime": "8 min read",
+    "url": "#"
+  },
+  {
+    "title": "Build a climate data story map",
+    "summary": "Analyze open climate datasets, map insights with Leaflet.js, and propose local actions.",
+    "author": "Impact Builders",
+    "date": "February 12, 2024",
+    "level": "advanced",
+    "topics": ["data", "web"],
+    "readTime": "16 min read",
+    "url": "#"
+  }
+]
