@@ -1,230 +1,186 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>About Learn N Code</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-    <link rel="stylesheet" href="assets/css/main.css">
-    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/site.js"></script>
   </head>
   <body>
     <header>
       <div class="container navbar">
         <a class="brand" href="index.html">
-          <img src="logo.png" alt="Learn N Code" width="56" height="56">
+          <img src="logo.png" alt="Learn N Code logo" />
           <span>Learn N Code</span>
         </a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
         <nav>
-          <ul class="nav-links">
+          <ul data-open="false">
             <li><a href="index.html">Home</a></li>
-            <li><a href="blog.html">Learning Library</a></li>
-            <li><a class="active" href="about.html">About</a></li>
-            <li><a href="https://github.com/LearnNCode-org" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a aria-current="page" href="about.html">About</a></li>
           </ul>
         </nav>
-        <div class="nav-cta">
-          <a class="btn-secondary btn" href="mailto:contact@learnncode.org">
-            <i class="bi bi-envelope"></i>
-            Contact
-          </a>
-          <a class="btn" href="blog.html">
-            <i class="bi bi-book"></i>
-            Explore resources
-          </a>
+        <div class="nav-actions">
+          <a class="btn btn-secondary" href="mailto:hello@learnncode.org">Partner with us</a>
+          <a class="btn btn-primary" href="programs.html">Start a club</a>
         </div>
       </div>
     </header>
 
-    <main>
-      <section class="page-hero">
-        <div class="container">
-          <h1>Our story, mission, and promise</h1>
+    <main class="container">
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="badge">Our story</span>
+          <h1>Learn N Code started as a kitchen table experiment for a few curious kids.</h1>
           <p>
-            Learn N Code began as a grassroots effort to help kids fall in love with technology. Today we are a vibrant
-            collective of educators, mentors, and families building joyful, inclusive learning experiences powered by
-            community and AI.
+            Today we’re building an open learning ecosystem where families, teachers, and mentors can launch coding
+            adventures that feel playful, purposeful, and welcoming to every kid’s identity.
           </p>
         </div>
+        <div class="hero-image">
+          <figure>
+            <img
+              src="https://images.unsplash.com/photo-1582719478248-70cdb56c2866?auto=format&fit=crop&w=1200&q=80"
+              alt="Mentors collaborating"
+            />
+          </figure>
+        </div>
       </section>
 
-      <section class="section">
-        <div class="container about-grid">
-          <article class="about-card">
-            <h3>Mission</h3>
-            <p>Empower young people to create with technology, think critically about the world around them, and lead with empathy.</p>
-            <p>We nurture curiosity through storytelling, hands-on tinkering, and supportive mentorship.</p>
+      <section class="layout-alt">
+        <div class="section-header">
+          <h2 class="section-title">What we believe</h2>
+          <p class="section-subtitle">
+            We are an educator-led, community-powered nonprofit-in-progress focused on lowering barriers to technology
+            education.
+          </p>
+        </div>
+        <div class="section-card-grid">
+          <article class="card">
+            <h3>Access is a right</h3>
+            <p>
+              Every child deserves to try coding in a space that reflects their culture, language, and interests. Our
+              programs are intentionally designed for mixed-ability groups.
+            </p>
           </article>
-          <article class="about-card">
-            <h3>Vision</h3>
-            <p>A future where every learner has access to inspiring computer science education, regardless of geography, identity, or income.</p>
-            <p>We imagine classrooms and community spaces powered by creativity, collaboration, and inclusive AI tools.</p>
+          <article class="card">
+            <h3>Play is powerful</h3>
+            <p>
+              We blend storytelling, art, music, and science to make technology more human. Joy is a prerequisite for
+              persistence.
+            </p>
           </article>
-          <article class="about-card">
-            <h3>Values</h3>
-            <ul style="color: var(--muted-text); display: grid; gap: 0.5rem; padding-left: 1.25rem;">
-              <li>Joyful learning and play</li>
-              <li>Accessibility and belonging</li>
-              <li>Responsible innovation</li>
-              <li>Community-driven impact</li>
-            </ul>
+          <article class="card">
+            <h3>People before platforms</h3>
+            <p>
+              Technology is a tool for relationships. We invest in mentors, peer support, and community celebrations as
+              much as curriculum.
+            </p>
           </article>
         </div>
       </section>
 
-      <section class="section" id="mentorship">
-        <div class="container">
-          <div class="section-header">
-            <h2 class="section-title">How we support learners</h2>
-            <p class="section-subtitle">Blending mentoring, technology, and storytelling to create a supportive ecosystem.</p>
+      <section>
+        <div class="section-header">
+          <h2 class="section-title">Our roadmap</h2>
+          <p class="section-subtitle">Here’s how we’re growing Learn N Code in the next 12 months.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-step">
+            <h4>Spring · Pilot chapters</h4>
+            <p>Launch three micro-clubs in libraries and community centers with mentorship training.</p>
           </div>
-          <div class="values-grid">
-            <article class="value-card">
-              <span class="feature-icon"><i class="bi bi-person-hearts"></i></span>
-              <h3>Mentor circles</h3>
-              <p>Weekly sessions led by volunteer technologists and teen leaders who provide encouragement, feedback, and real-world insights.</p>
-            </article>
-            <article class="value-card">
-              <span class="feature-icon"><i class="bi bi-joystick"></i></span>
-              <h3>Project studios</h3>
-              <p>Theme-based studios (games, storytelling, robotics) that culminate in demo days where learners celebrate each other's creations.</p>
-            </article>
-            <article class="value-card">
-              <span class="feature-icon"><i class="bi bi-cloud-arrow-down"></i></span>
-              <h3>Resource library</h3>
-              <p>Curated lesson playlists, tutorial videos, and printable guides for families and educators to remix and reuse.</p>
-            </article>
-            <article class="value-card">
-              <span class="feature-icon"><i class="bi bi-shield-lock"></i></span>
-              <h3>Safety first</h3>
-              <p>Clear participation guidelines, moderated online spaces, and ongoing digital citizenship workshops.</p>
-            </article>
+          <div class="timeline-step">
+            <h4>Summer · Open Lab</h4>
+            <p>Release our AI Lab beta and invite kids around the world to test projects with us.</p>
+          </div>
+          <div class="timeline-step">
+            <h4>Autumn · Storybank</h4>
+            <p>Publish multilingual project guides co-created with young makers and educators.</p>
+          </div>
+          <div class="timeline-step">
+            <h4>Winter · Impact toolkit</h4>
+            <p>Share open-source resources for clubs to measure belonging, confidence, and creative growth.</p>
           </div>
         </div>
       </section>
 
-      <section class="section" id="team">
-        <div class="container">
-          <div class="section-header">
-            <h2 class="section-title">Meet the Learn N Code collective</h2>
-            <p class="section-subtitle">A volunteer-powered team of educators, engineers, designers, and dreamers.</p>
-          </div>
-          <div class="values-grid">
-            <article class="value-card">
-              <h3>Program designers</h3>
-              <p>Experienced educators and curriculum writers craft playful experiences aligned with standards and learner interests.</p>
-              <span class="badge-light">Led by: Priya & Mateo</span>
-            </article>
-            <article class="value-card">
-              <h3>Mentor guild</h3>
-              <p>College students and professionals volunteer time to coach clubs, give tech talks, and provide portfolio feedback.</p>
-              <span class="badge-light">Led by: Jada</span>
-            </article>
-            <article class="value-card">
-              <h3>Innovation studio</h3>
-              <p>Developers and designers prototype AI tools, interactive lessons, and accessible design systems with student co-creators.</p>
-              <span class="badge-light">Led by: Chris & Noor</span>
-            </article>
-            <article class="value-card">
-              <h3>Community partners</h3>
-              <p>Libraries, schools, and nonprofits open doors for local events, resource sharing, and scholarships.</p>
-              <span class="badge-light">Join us!</span>
-            </article>
-          </div>
+      <section class="layout-alt">
+        <div class="section-header">
+          <h2 class="section-title">Meet the crew</h2>
+          <p class="section-subtitle">
+            A blend of educators, designers, developers, and teen ambassadors who believe learning should feel like
+            discovery.
+          </p>
+        </div>
+        <div class="section-card-grid">
+          <article class="card">
+            <h3>Educator Studio</h3>
+            <p>Teachers and librarians prototyping inclusive curriculum and facilitation tips.</p>
+          </article>
+          <article class="card">
+            <h3>Design & Dev Guild</h3>
+            <p>Volunteers shaping our digital experiences, visual identity, and AI lab tools.</p>
+          </article>
+          <article class="card">
+            <h3>Teen Council</h3>
+            <p>High-school mentors leading workshops, coding jams, and welcoming new members.</p>
+          </article>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container">
-          <div class="section-header">
-            <h2 class="section-title">Our journey so far</h2>
-            <p class="section-subtitle">A snapshot of milestones that have shaped the Learn N Code community.</p>
-          </div>
-          <div class="timeline">
-            <div class="timeline-item">
-              <h3>2019 — First neighborhood code club</h3>
-              <p>We started with five students around a kitchen table, building paper circuits and Scratch games.</p>
-            </div>
-            <div class="timeline-item">
-              <h3>2020 — Global virtual classrooms</h3>
-              <p>Partnered with libraries and after-school programs to reach learners across three continents during remote learning.</p>
-            </div>
-            <div class="timeline-item">
-              <h3>2022 — AI Playground pilots</h3>
-              <p>Launched kid-friendly AI companions with educator oversight to spark curiosity while keeping privacy top of mind.</p>
-            </div>
-            <div class="timeline-item">
-              <h3>2023 — Community build-a-thons</h3>
-              <p>Hosted hybrid events where students, parents, and mentors designed solutions for local challenges.</p>
-            </div>
-          </div>
+      <section>
+        <div class="section-header">
+          <h2 class="section-title">Let’s build the next chapter</h2>
+          <p class="section-subtitle">
+            We’re seeking partners, storytellers, and curious volunteers to help us shape a global playground for
+            learning.
+          </p>
         </div>
-      </section>
-
-      <section class="section">
-        <div class="container">
-          <div class="cta-section">
-            <h2>Collaborate with Learn N Code</h2>
-            <p>We are expanding our programs, mentorship network, and AI-powered tools. Let's co-create experiences that make technology joyful for every learner.</p>
-            <div class="cta-actions">
-              <a class="btn" href="mailto:contact@learnncode.org"><i class="bi bi-people"></i> Become a partner</a>
-              <a class="btn btn-secondary" href="mailto:volunteer@learnncode.org"><i class="bi bi-heart"></i> Volunteer</a>
-            </div>
-          </div>
+        <div class="section-card-grid">
+          <article class="card">
+            <h3>Host a club</h3>
+            <p>Bring Learn N Code to your school, library, or neighborhood makerspace.</p>
+          </article>
+          <article class="card">
+            <h3>Contribute curriculum</h3>
+            <p>Share your favorite lesson plans or remix ours for different age groups.</p>
+          </article>
+          <article class="card">
+            <h3>Invest in the mission</h3>
+            <p>Support scholarships, hardware libraries, and mentor training.</p>
+          </article>
         </div>
       </section>
     </main>
 
-    <footer>
+    <footer class="footer">
       <div class="container">
-        <div class="footer-grid">
-          <div>
-            <div class="footer-brand">
-              <img src="logo.png" alt="Learn N Code logo" width="48" height="48">
-              <span>Learn N Code</span>
-            </div>
-            <p style="margin-top: 1rem;">Inspiring the next wave of creators through community, creativity, and technology.</p>
-          </div>
-          <div>
-            <h4>Quick links</h4>
-            <div class="footer-links">
-              <a href="index.html#learning-paths">Learning Paths</a>
-              <a href="blog.html">Learning Library</a>
-              <a href="#mentorship">Mentorship</a>
-              <a href="#team">Our Collective</a>
-            </div>
-          </div>
-          <div>
-            <h4>Contact</h4>
-            <div class="footer-links">
-              <a href="mailto:contact@learnncode.org">contact@learnncode.org</a>
-              <a href="mailto:volunteer@learnncode.org">volunteer@learnncode.org</a>
-            </div>
-            <div class="social-links">
-              <a href="https://github.com/LearnNCode-org" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
-              <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
-            </div>
-          </div>
-          <div>
-            <h4>Newsletter</h4>
-            <p>Be the first to hear about pilots, workshops, and scholarship opportunities.</p>
-            <div class="input-group">
-              <input type="email" placeholder="you@example.com" aria-label="Email">
-              <button class="btn" type="button">Subscribe</button>
-            </div>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <small>© <span id="year"></span> Learn N Code. All rights reserved.</small>
-        </div>
+        <a class="brand" href="index.html">
+          <img src="logo.png" alt="Learn N Code logo" />
+          <span>Learn N Code</span>
+        </a>
+        <ul class="footer-nav">
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a aria-current="page" href="about.html">About</a></li>
+          <li><a href="mailto:hello@learnncode.org">Contact</a></li>
+        </ul>
+        <small>We’re building this together. Reach out if you’d like to collaborate.</small>
       </div>
     </footer>
-
-    <script>
-      document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
   </body>
 </html>
