@@ -1,0 +1,13 @@
+name = "learnncode-site"
+main = "worker.js"
+compatibility_date = "2024-06-06"
+
+[assets]
+directory = "."
+binding = "ASSETS"
+exclude = [
+  "wrangler.toml",
+  "worker.js",
+  "README.md",
+  "**/.git*"
+]
